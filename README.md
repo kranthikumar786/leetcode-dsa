@@ -452,6 +452,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2277-count-equal-and-divisible-pairs-in-an-array](https://github.com/kranthikumar786/leetcode-dsa/tree/master/2277-count-equal-and-divisible-pairs-in-an-array) |
 | [2280-count-good-triplets-in-an-array](https://github.com/kranthikumar786/leetcode-dsa/tree/master/2280-count-good-triplets-in-an-array) |
 | [2292-counting-words-with-a-given-prefix](https://github.com/kranthikumar786/leetcode-dsa/tree/master/2292-counting-words-with-a-given-prefix) |
+| [2295-replace-elements-in-an-array](https://github.com/kranthikumar786/leetcode-dsa/tree/master/2295-replace-elements-in-an-array) |
 | [2307-replace-non-coprime-numbers-in-array](https://github.com/kranthikumar786/leetcode-dsa/tree/master/2307-replace-non-coprime-numbers-in-array) |
 | [2308-divide-array-into-equal-pairs](https://github.com/kranthikumar786/leetcode-dsa/tree/master/2308-divide-array-into-equal-pairs) |
 | [2310-minimum-operations-to-halve-array-sum](https://github.com/kranthikumar786/leetcode-dsa/tree/master/2310-minimum-operations-to-halve-array-sum) |
@@ -969,6 +970,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2220-find-all-possible-recipes-from-given-supplies](https://github.com/kranthikumar786/leetcode-dsa/tree/master/2220-find-all-possible-recipes-from-given-supplies) |
 | [2237-longest-palindrome-by-concatenating-two-letter-words](https://github.com/kranthikumar786/leetcode-dsa/tree/master/2237-longest-palindrome-by-concatenating-two-letter-words) |
 | [2274-keep-multiplying-found-values-by-two](https://github.com/kranthikumar786/leetcode-dsa/tree/master/2274-keep-multiplying-found-values-by-two) |
+| [2295-replace-elements-in-an-array](https://github.com/kranthikumar786/leetcode-dsa/tree/master/2295-replace-elements-in-an-array) |
 | [2308-divide-array-into-equal-pairs](https://github.com/kranthikumar786/leetcode-dsa/tree/master/2308-divide-array-into-equal-pairs) |
 | [2362-minimum-rounds-to-complete-all-tasks](https://github.com/kranthikumar786/leetcode-dsa/tree/master/2362-minimum-rounds-to-complete-all-tasks) |
 | [2429-design-a-food-rating-system](https://github.com/kranthikumar786/leetcode-dsa/tree/master/2429-design-a-food-rating-system) |
@@ -1309,6 +1311,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2260-divide-a-string-into-groups-of-size-k](https://github.com/kranthikumar786/leetcode-dsa/tree/master/2260-divide-a-string-into-groups-of-size-k) |
 | [2274-keep-multiplying-found-values-by-two](https://github.com/kranthikumar786/leetcode-dsa/tree/master/2274-keep-multiplying-found-values-by-two) |
 | [2288-count-operations-to-obtain-zero](https://github.com/kranthikumar786/leetcode-dsa/tree/master/2288-count-operations-to-obtain-zero) |
+| [2295-replace-elements-in-an-array](https://github.com/kranthikumar786/leetcode-dsa/tree/master/2295-replace-elements-in-an-array) |
 | [2324-find-triangular-sum-of-an-array](https://github.com/kranthikumar786/leetcode-dsa/tree/master/2324-find-triangular-sum-of-an-array) |
 | [2343-count-unguarded-cells-in-the-grid](https://github.com/kranthikumar786/leetcode-dsa/tree/master/2343-count-unguarded-cells-in-the-grid) |
 | [2408-number-of-people-aware-of-a-secret](https://github.com/kranthikumar786/leetcode-dsa/tree/master/2408-number-of-people-aware-of-a-secret) |
