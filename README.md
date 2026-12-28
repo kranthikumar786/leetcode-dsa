@@ -668,6 +668,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3904-smallest-stable-index-ii](https://github.com/kranthikumar786/leetcode-dsa/tree/master/3904-smallest-stable-index-ii) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/kranthikumar786/leetcode-dsa/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/kranthikumar786/leetcode-dsa/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/kranthikumar786/leetcode-dsa/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -735,6 +736,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3789-maximize-subarrays-after-removing-one-conflicting-pair](https://github.com/kranthikumar786/leetcode-dsa/tree/master/3789-maximize-subarrays-after-removing-one-conflicting-pair) |
 | [3794-find-the-minimum-amount-of-time-to-brew-potions](https://github.com/kranthikumar786/leetcode-dsa/tree/master/3794-find-the-minimum-amount-of-time-to-brew-potions) |
 | [3904-smallest-stable-index-ii](https://github.com/kranthikumar786/leetcode-dsa/tree/master/3904-smallest-stable-index-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/kranthikumar786/leetcode-dsa/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Rolling Hash
 |  |
 | ------- |
